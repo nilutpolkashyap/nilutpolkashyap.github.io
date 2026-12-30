@@ -1,330 +1,268 @@
 <!DOCTYPE html>
-<html>
-  <head>           
-    <!-- Start of HEAD tag-->
-    <!-- Google analytics tag-->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYT7LTXTWM"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nilutpol Kashyap | Robotics Engineer</title>
+  <meta name="description" content="Portfolio of Nilutpol Kashyap, a robotics engineer working with ROS 2, autonomous navigation, simulation and edge AI.">
+  <meta property="og:title" content="Nilutpol Kashyap | Robotics Engineer">
+  <meta property="og:description" content="Portfolio of Nilutpol Kashyap, a robotics engineer working with ROS 2, autonomous navigation, simulation and edge AI.">
+  <meta property="og:image" content="https://nilutpolkashyap.github.io/assets/images/website_carousel_images1.png">
+  <link rel="icon" href="assets/images/website_icon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..700;1,400..700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYT7LTXTWM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8J851T653K');
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-      gtag('config', 'G-8J851T653K');
-    </script>  
-    <!-- End of Google analytics tag-->
-    
-    <!-- Website icon and name-->
-    <link rel="shortcut icon" href="assets/images/website_icon.ico" />
-    <title>Nilutpol Kashyap - Robotics Engineer | Portfolio</title>
+  <header class="top">
+    <a class="home" href="index.html"><img src="assets/images/logo.png" alt="" width="605" height="412">Nilutpol Kashyap</a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main">
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="opensource.html">Open source</a>
+        <a href="blogs.html">Blog</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="about.html">About</a>
+    </nav>
+  </header>
 
-    <!-- View port meta tags -->
-    <meta content="width=device-width; initial-scale=1.0; maximum-scale=1.0;  user-scalable=0;" name="viewport">
-    <!-- CSS tags -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css'>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+  <main id="main">
+    <section class="hero">
+      <div class="inner">
+        <div>
+          <h1>Nilutpol Kashyap</h1>
+          <p>Robotics engineer working on autonomous navigation with ROS 2 and NVIDIA Isaac Sim. I like to break and make things.</p>
+        </div>
+        <div>
+          <canvas id="navsim" role="img" aria-label="Simulated mobile robot exploring a building with lidar and drawing a map as it drives"></canvas>
+          <div class="simbar">
+            <span>Click or tap the map to send the robot somewhere.</span>
+            <span id="navsim-status" class="soft"></span>
+            <button type="button" id="navsim-pause">Pause</button>
+            <button type="button" id="navsim-reset">Reset map</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  </head>          
-  <!-- End of HEAD tag-->
+    <section class="band">
+      <div class="inner">
+        <div class="split intro">
+          <div>
+            <img class="portrait" src="assets/images/intro-card.png" alt="Nilutpol Kashyap" width="375" height="510">
+          </div>
+          <div>
+            <h2>Hi there, I'm Nilutpol</h2>
+            <p style="margin:4px 0 14px"><button type="button" id="say-name">Hear how to say my name</button></p>
+            <p class="lead">I am a Robotics Software Engineer at <a href="https://accelerationrobotics.com/">Acceleration Robotics</a> and focusing on deploying autonomous navigation for agricultural robotics in Nvidia Isaac Sim and ROS 2. I am also an Intel Edge Software Innovator at the <a href="https://www.intel.com">Intel Corporation</a> where I leverage various Intel Edge AI tools and explore them.</p>
+            <p>I describe myself as a hardworking engineer who adapts quickly to new changes. In my free time, I work on contributing to open-source projects by doing bugfixes and adding features.</p>
+            <p><a href="about.html">Learn more about my journey</a></p>
+            <div class="motto">
+              <img src="assets/images/robot-dance.gif" alt="Cartoon robot dancing" width="110" height="110">
+              <p style="margin:0"><i>"Making the world a better place, one robot at a time."</i></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Start of body tag -->
-  <body class="background">
-    <!-- Start Navigation bar -->
-    <nav class="sticky-top navbar navbar-expand-lg navbar-dark" style="background-color: #3414b6;">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="index.html">
-          <img src="assets/images/logo2.png" alt="Website logo" width="85"> 
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav mr-auto">
-            <li class="nav-item">
-              <a class="nav-link active" style="font-size: 110%;" href="index.html"> Home </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="projects.html"> Projects</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="experience.html"> Experience</a>
-            </li>
-            <!-- <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="publications.html"> Publications</a>
-            </li> -->
-            <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="opensource.html"> Open-Source</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="blogs.html"> Blogs</a>
-            </li>
-            <!-- <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="mentions.html"> Mentions</a>
-            </li> -->
-            <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="achievements.html"> Achievements</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" style="font-size: 110%;" href="about.html"> About</a>
-            </li>
+    <section class="band ruled">
+      <div class="inner">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article>
+            <a href="https://www.hackster.io/nilutpolkashyap/gesture-control-robot-3cf36d"><img src="https://hackster.imgix.net/uploads/attachments/1445811/_EBu4SwZY1r.blob?auto=compress%2Cformat&amp;w=900&amp;h=675&amp;fit=min" alt="Gesture Control Robot" loading="lazy"></a>
+            <h3><a href="https://www.hackster.io/nilutpolkashyap/gesture-control-robot-3cf36d">Gesture Control Robot</a></h3>
+            <p>A gesture-controlled robot controlled by sending commands from an M5Stack ESP32 board.</p>
+            <p><a href="https://github.com/nilutpolkashyap/esp32_gesture_controlled_robot">GitHub</a> &nbsp; <a href="https://youtu.be/8N5QnSPLmAM">Video</a></p>
+          </article>
+          <article>
+            <a href="https://github.com/nilutpolkashyap/esp32s3-smartwatch"><img src="assets/images/esp32s3-smartwatch.png" alt="ESP32 Smartwatch" loading="lazy"></a>
+            <h3><a href="https://github.com/nilutpolkashyap/esp32s3-smartwatch">ESP32 Smartwatch</a></h3>
+            <p>ESP32 Smartwatch using Waveshare ESP32-S3 Development Board, Squareline Studio and LVGL</p>
+            <p><a href="https://github.com/nilutpolkashyap/esp32s3-smartwatch">GitHub</a> &nbsp; <a href="https://youtube.com/playlist?list=PLS0KTyMEwIDgkiFz0CoxG3WPUxODmC258&amp;si=edGbwZcEwv5eyMJ8">Video</a></p>
+          </article>
+          <article>
+            <a href="https://github.com/nilutpolkashyap/fusion2urdf"><img src="assets/images/fusion2urdf.jpg" alt="fusion2urdf Plugin" loading="lazy"></a>
+            <h3><a href="https://github.com/nilutpolkashyap/fusion2urdf">fusion2urdf Plugin</a></h3>
+            <p>Export URDF from Fusion 360 for using with ROS/ROS 2 Gazebo Classic and Gazebo Sim.</p>
+            <p><a href="https://github.com/nilutpolkashyap/fusion2urdf">GitHub</a></p>
+          </article>
+          <article>
+            <a href="https://github.com/nilutpolkashyap/air_guitar"><img src="https://raw.githubusercontent.com/nilutpolkashyap/air_guitar/openvino_openpose/images/Output1.JPG" alt="Air Guitar - Gesture Based Guitar" loading="lazy"></a>
+            <h3><a href="https://github.com/nilutpolkashyap/air_guitar">Air Guitar - Gesture Based Guitar</a></h3>
+            <p>Play the Guitar without having any physical instruments by just using hand gestures.</p>
+            <p><a href="https://github.com/nilutpolkashyap/air_guitar">GitHub</a> &nbsp; <a href="https://youtu.be/jAbdUZQsDHc">Video</a></p>
+          </article>
+        </div>
+        <p style="margin-top:40px"><a href="projects.html">All projects</a></p>
+      </div>
+    </section>
+
+    <section class="slideshow" id="slideshow" aria-label="Photos">
+      <div class="slides" tabindex="0" role="group" aria-label="Photo strip, scroll sideways">
+        <figure>
+          <div class="frame"><img src="assets/images/roscon_india_2000.webp" alt="Team standing on stage in front of the ROSCon India screen" width="2000" height="1333" loading="lazy"></div>
+          <figcaption>ROSCon India</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="assets/mentions/carousel_images/mention7.png" alt="Nilutpol speaking at a podium beside a large screen showing the talk title" width="1440" height="900" loading="lazy"></div>
+          <figcaption>Talk to Your Robot: Building AI-Powered Voice and Vision Agents with ROS 2, ROSCon India 2025, Pune</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img class="trim" src="assets/achievements/gesture-control-bot1.png" alt="Two-wheeled robot with exposed electronics and a small handheld controller" width="800" height="500" loading="lazy"></div>
+          <figcaption>Gesture Control Bot, Best Hardware Hack at HackNYU 2022</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img class="trim" src="assets/achievements/raspberry-pi-based2.png" alt="Lettuce growing in a frame of white pipes wired to a Raspberry Pi" width="800" height="500" loading="lazy"></div>
+          <figcaption>Raspberry Pi based Smart Hydroponics Farming System, MakeHarvard 2021</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img class="trim" src="assets/achievements/iicdc1.png" alt="Group of people holding kits in the Texas Instruments Innovation Lab" width="800" height="500" loading="lazy"></div>
+          <figcaption>India Innovation Challenge Design Contest 2019, semi-finalist</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img class="trim" src="assets/achievements/maze-robot1.png" alt="Group on stage at Sharda University during a prize presentation" width="800" height="500" loading="lazy"></div>
+          <figcaption>First prize, Maze Runner Robotics Competition, 2019</figcaption>
+        </figure>
+      </div>
+      <div class="slide-controls" hidden>
+        <button type="button" class="slide-prev">Previous</button>
+        <span class="slide-count">1 of 6</span>
+        <button type="button" class="slide-next">Next</button>
+        <button type="button" class="slide-play">Pause</button>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="inner">
+        <h2>Recent highlights</h2>
+        <ul class="rows">
+          <li>
+            <div class="soft">Dec 2025<br>Talk</div>
+            <div>
+              <h3>ROSCon India 2025, Pune</h3>
+              <p>Delivered a talk on Talk to Your Robot: Building AI-Powered Voice and Vision Agents with ROS 2 at ROSCon India 2025, Pune</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Dec 2025<br>Organizer</div>
+            <div>
+              <h3>ROSCon India 2025, Pune</h3>
+              <p>Organizing team of ROSCon India 2025, Pune as part of Acceleration Robotics</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Dec 2024<br>Organizer</div>
+            <div>
+              <h3>ROSCon India 2024, Bengaluru</h3>
+              <p>Organizing team of ROSCon India 2024, Bengaluru as part of Acceleration Robotics</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">May 2024<br>Talk</div>
+            <div>
+              <h3>ROS Meetup Lagos 2024</h3>
+              <p>Delivered a workshop on Application of Vision Language Models with ROS 2 workshop at ROS Meetup Lagos 2024</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Dec 2023<br>Organizer</div>
+            <div>
+              <h3>ROSCon India 2023, Bengaluru</h3>
+              <p>Organizing team of ROSCon India 2023, Bengaluru as part of Acceleration Robotics</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Sep 2023<br>Career</div>
+            <div>
+              <h3>Intel Software Innovator for Edge</h3>
+              <p>Joined Intel Software Innovator Program for Edge as a Edge Software Innovator</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Aug 2023<br>Career</div>
+            <div>
+              <h3>Acceleration Robotics</h3>
+              <p>Joined Acceleration Robotics as a full-time Robotics Engineer</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Sep 2022<br>Presentation</div>
+            <div>
+              <h3>Tech Expo 2022, IIT Guwahati</h3>
+              <p>Presented my prototype work on Internet Controlled Teleoperation Robot using Raspberry Pi at Techniche Tech Expo 2022 at IIT Guwahati</p>
+            </div>
+          </li>
+          <li>
+            <div class="soft">Jun 2022<br>Talk</div>
+            <div>
+              <h3>ROS Developers Day 2022</h3>
+              <p>Gave a talk on Using Firebase Realtime Database to Control Robots Remotely over the Internet at ROS Developers Meetup 2022</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band ruled">
+      <div class="inner">
+        <div class="split">
+          <h2>Check out my profiles</h2>
+          <ul class="links lead">
+            <li><a href="https://www.youtube.com/@nilutpolsrobotlab">YouTube</a></li>
+            <li><a href="https://www.hackster.io/nilutpolkashyap">Hackster.io</a></li>
+            <li><a href="https://www.instructables.com/member/nilutpolkashyap/">Instructables</a></li>
+            <li><a href="https://devpost.com/nilutpol_kashyap">Devpost</a></li>
+            <li><a href="https://medium.com/@nilutpolkashyap">Medium</a></li>
+            <li><a href="https://devfolio.co/@nilutpolkashyap">Devfolio</a></li>
+            <li><a href="https://app.theconstructsim.com/nkelectronicshlnp/">The Construct</a></li>
           </ul>
         </div>
       </div>
-    </nav>
-    <!-- End Navigation bar -->
+    </section>
+  </main>
 
-    <!-- Start Main Body -->
-    <div class="mainbody">
-      
-      <!-- Start Carousel Image Slider -->
-      <div id="carouselDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-          <!-- <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="1" aria-label="Slide 2"></button> -->
-          <!-- <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="2" aria-label="Slide 3"></button> -->
-          <!-- <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="3" aria-label="Slide 4"></button> -->
-        </div>
-        <div class="carousel-inner">
-          <div class="carousel-item active" style="background-image: url(assets/images/website_carousel_images1.png);background-position: center center;"  data-bs-interval="7000">
-            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="800" height="500px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: First slide" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" style="fill-opacity: .0;"></rect></svg>            
-            <div class="carousel-caption" style="max-width: 100%;width:100%;left: 0;">
-              <div class="css-typing" align="center" >
-                <p class="nameheader" style="color: #72c5f3;text-shadow: 0 0 3px #FF0000;">Hi, I Am NILUTPOL KASHYAP</p>
-                <p class="quoteheader" style="font-weight: 950;color: #39e722;text-shadow: 0 0 3px #FF0000;">I Like to BREAK & MAKE Things</p>
-              </div>
-              <div>
-                <a href="https://www.linkedin.com/in/nilutpolkashyap/"><i class="fab fa-linkedin-in fa-2x" style="color: #0082ca;margin-left: 10px;"></i></a>&emsp;
-                <a href="https://github.com/nilutpolkashyap"><i class="fab fa-github fa-2x" style="color: #333333;margin-left: 10px;"></i></a>&emsp;
-                <a href="https://www.youtube.com/@nilutpolsrobotlab"><i class="fab fa-youtube fa-2x" style="color: #ed302f;margin-left: 10px;"></i></a>
-              </div>
-            </div>
-          </div>
-          <!-- <div class="carousel-item" style="background-image: url(assets/images/image11.png);background-position: center center;"  data-bs-interval="7000">
-            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="800" height="500px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: First slide" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" style="fill-opacity: .0;"></rect></svg>            
-            <div class="carousel-caption  text-start" >
-              <h1 class="nameheader" style="color: #ebf308;text-shadow: 0 0 3px #000000;">fusion2urdf</h1>
-              <p class="quoteheader" style="font-weight: 850;color: #240cff;text-shadow: 0 0 3px #FF0000;">Create URDF from Fusion 360</p>
-              <p><a class="btn btn-lg btn-primary" href="https://github.com/nilutpolkashyap/fusion2urdf">fusion2urdf -  Github</a></p>
-            </div>
-          </div> -->
-          <!-- <div class="carousel-item" style="background-image: url(assets/images/3.jpg);background-position: center center;"  data-bs-interval="7000">
-            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="800" height="500px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: First slide" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" style="fill-opacity: .0;"></rect></svg>            
-            <div class="carousel-caption text-end">
-              <h1 class="nameheader">Project 2</h1>
-              <p class="quoteheader">Some details about Project 2.</p>
-              <p><a class="btn btn-lg btn-primary" href="#">See project</a></p>
-              <div style="text-align:center">
-                <a href="https://www.linkedin.com/in/nilutpolkashyap/"><i class="fab fa-linkedin-in fa-2x" style="color: #0082ca;margin-left: 10px;"></i></a>&emsp;
-                <a href="https://github.com/nilutpolkashyap"><i class="fab fa-github fa-2x" style="color: #333333;margin-left: 10px;"></i></a>&emsp;
-                <a href="https://www.youtube.com/@nilutpolsrobotlab"><i class="fab fa-youtube fa-2x" style="color: #ed302f;margin-left: 10px;"></i></a>
-              </div>
-            </div>
-          </div> -->
-          <!-- <div class="carousel-item" style="background-image: url(assets/images/website_carousel_images4.jpg);background-position: center center;"  data-bs-interval="7000">
-            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="800" height="500px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: First slide" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" style="fill-opacity: .0;"></rect></svg>            
-            <div class="carousel-caption">
-              <h1 class="nameheader animated-color" style="color: rgb(237, 234, 46);text-shadow: 0 0 3px #FF0000;">ROSDEVDAY 2022</h1>
-              <p><a class="btn btn-lg btn-primary" href="https://www.theconstructsim.com/ros-developers-day-2022/">Watch Recap</a></p>
-            </div>
-          </div> -->
-        </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDark" data-bs-slide="prev" style="bottom: -85%;">
-          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselDark" data-bs-slide="next" style="bottom: -85%;">
-          <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
-        </button>
+  <footer class="foot band">
+    <div class="inner">
+      <h2>Connect with me</h2>
+      <div class="cols">
+        <ul>
+          <li><a href="https://www.linkedin.com/in/nilutpolkashyap/">LinkedIn</a></li>
+          <li><a href="https://github.com/nilutpolkashyap">GitHub</a></li>
+          <li><a href="https://www.youtube.com/@nilutpolsrobotlab">YouTube</a></li>
+          <li><a href="https://discordapp.com/users/601428643553607690">Discord</a></li>
+        </ul>
+        <ul>
+          <li><a href="mentions.html">Mentions</a></li>
+          <li><a href="timeline.html">Timeline</a></li>
+          <li><a href="publications.html">Publications</a></li>
+        </ul>
       </div>
-      <!-- End Carousel Image Slider -->
-      
-      <!-- Start About me body -->
-      <div class="about_me_body" style="padding-top: 20px;">
-        <div class="about_me">
-          <div class="intro-card-container">
-            <div class="intro-card-image">
-              <img src="assets/images/robot-dance.gif" alt="Image Description">
-            </div>
-            <div class="intro-card-links">
-              <p align="center" style="font-size: large;"><b><i>"Making the world a better place, one robot at a time."</i></b></p><br/>
-              <p align="center" style="font-size: large;"><b>Connect with me:</b></p>
-              <div class="intro-card-links-inside">
-                <a title="Linkedin - Nilutpol Kashyap" href="https://www.linkedin.com/in/nilutpolkashyap/"><i class="fab fa-linkedin-in fa-2x" style="color: #0082ca;margin-left: 10px;"></i></a>&emsp;
-                <a title="Github - Nilutpol Kashyap" href="https://github.com/nilutpolkashyap"><i class="fab fa-github fa-2x" style="color: #333333;margin-left: 10px;"></i></a>&emsp;
-                <a title="Discord - Nilutpol Kashyap" href="https://discordapp.com/users/601428643553607690"><i class="fab fa-discord fa-2x" style="margin-left: 10px;"></i></a>&emsp;
-              </div>
-            </div>
-            <div class="intro-card-text" style=" font-size: 17px; text-align: justify;">
-              <p class="unselectable">
-                <b>Hi there, I'm Nilutpol Kashyap<button id="audiobutton" onclick="snd.play()">▶︎•၊၊||၊|။||||။၊|။•</button>. </b>I am a Robotics Software Engineer at <a style="color:#333333;" href="https://accelerationrobotics.com/">Acceleration Robotics</a> and focusing on deploying autonomous navigation for 
-                agricultural robotics in Nvidia Isaac Sim and ROS 2. I am also an Intel Edge Software Innovator at the <a style="color:#333333;" href="https://www.intel.com">Intel Corporation</a> where I 
-                leverage various Intel Edge AI tools and explore them. <br>
-              </p>
-              <p class="unselectable">
-                I describe myself as a hardworking engineer who adapts quickly to new changes. In my free time, I work on contributing to open-source 
-                projects by doing bugfixes and adding features.<br>
-              </p>
-              <div >
-                <button type="button" class="btn rounded-pill more_about_me" style="background-color: #4755b0;">
-                  <a class="more_about_me_link" href="about.html">Learn more about my journey</a>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div style="justify-content: center;">
-            <h3 align="center"><b>Check out my Profiles</b></h3>
-            <div class="profiles-container">
-              <a href="https://www.youtube.com/@nilutpolsrobotlab"><img title="YouTube" class="profiles-image-img" src="assets/images/logos/logo6.png" alt="https://www.youtube.com/@nilutpolsrobolab"></a>
-              <a href="https://www.hackster.io/nilutpolkashyap"><img title="Hackster.io" class="profiles-image-img" src="assets/images/logos/logo2.png" alt="https://www.hackster.io/nilutpolkashyap"></a>
-              <a href="https://www.instructables.com/member/nilutpolkashyap/"><img title="Instructables" class="profiles-image-img" src="assets/images/logos/logo7.png" alt="https://www.instructables.com/member/nilutpolkashyap/"></a>
-              <a href="https://devpost.com/nilutpol_kashyap"><img title="Devpost" class="profiles-image-img" src="assets/images/logos/logo1.png" alt="https://devpost.com/nilutpol_kashyap"></a>
-              <a href="https://medium.com/@nilutpolkashyap"><img title="Medium" class="profiles-image-img" src="assets/images/logos/logo3.png" alt="https://medium.com/@nilutpolkashyap"></a>
-              <a href="https://devfolio.co/@nilutpolkashyap"><img title="Devfolio" class="profiles-image-img" src="assets/images/logos/logo4.png" alt="https://devfolio.co/@nilutpolkashyap"></a>
-              <a href="https://app.theconstructsim.com/nkelectronicshlnp/"><img title="The Construct" class="profiles-image-img" src="assets/images/logos/logo5.png" alt="https://app.theconstructsim.com/nkelectronicshlnp/"></a>
-            </div>
-            <!-- <div style="font-style: italic;font-size: 20px;padding-left: 15px;padding-right: 15px;padding-top: 5px;">
-              "I offer a diverse menu of both Qualitative and Quantitative skills, and my toolkit is stocked with robotics and programming expertise. 
-              By carefully blending insights and objectives, I create robust robotics software applications that cater to the needs of my stakeholders."
-            </div> -->
-          </div>
-          <div class="line"></div>
-
-          <!-- Start Reecnt Projects Display -->
-          <!-- <h3 align="center"><b>Recent Projects</b></h3>
-          <div class="recent-projects">
-            <div class="recent-projects-container">
-              <div class="recent-projects-box">Box 1</div>
-              <div class="recent-projects-box">Box 2</div>
-              <div class="recent-projects-box">Box 3</div>
-            </div>
-          </div>
-          <div class="line"></div> -->
-          <!-- End Reecnt Projects Display -->
-
-          <!-- Start Reecnt Highlights Display --><br/>
-          <h3 align="center"><b>My Recent Highlights</b></h3>
-          <div class="recent-updates-container">
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Dec/2025] <font color="#005dff">[Talk]</font> ROSCon India 2025, Pune</div>
-              <div class="row-content">
-                <p>Delivered a talk on <b>Talk to Your Robot: Building AI-Powered Voice and Vision Agents with ROS 2</b> @ <b>ROSCon India 2025, Pune</b></p>
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Dec/2025] <font color="#ffae00">[Organizer]</font> ROSCon India 2025, Pune</div>
-              <div class="row-content">
-                <p>Organizing team of <b>ROSCon India 2025, Pune</b> as part of <b>Acceleration Robotics</b></p>  
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Dec/2024] <font color="#ffae00">[Organizer]</font> ROSCon India 2024, Bengaluru</div>
-              <div class="row-content">
-                <p>Organizing team of <b>ROSCon India 2024, Bengaluru</b> as part of <b>Acceleration Robotics</b></p>  
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [May/2024] <font color="#005dff">[Talk]</font> ROS Meeteup Lagos 2024 </div>
-              <div class="row-content">
-                <p>Delivered a workshop on <b>Application of Vision Language Models with ROS 2 workshop</b> @ <b>ROS Meetup Lagos 2024</b></p>
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Dec/2023] <font color="#ffae00">[Organizer]</font> ROSCon India 2023, Bengaluru</div>
-              <div class="row-content">
-                <p>Organizing team of <b>ROSCon India 2023, Bengaluru</b> as part of <b>Acceleration Robotics</b></p>  
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Sep/2023] <font color="#49ae3f">[Career]</font> Intel Software Innovator for Edge</div>
-              <div class="row-content">
-                <p>Joined <b>Intel Software Innovator Program for Edge</b> as a <b>Edge Software Innovator</b></p>  
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Aug/2023] <font color="#49ae3f">[Career]</font> Acceleration Robotics </div>
-              <div class="row-content">
-                <p>Joined <b>Acceleration Robotics</b> as a full-time <b>Robotics Engineer</b></p>              
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Sep/2022] <font color="#D2691E">[Presentation]</font> Tech Expo 2022, IIT Guwahati </div>
-              <div class="row-content">
-                <p>Preseneted my prototype work on <b>Internet Controlled Teleoperation Robot using Raspberry Pi</b> @ <b>Techniche Tech Expo 2022</b> at IIT Guwahati</p>
-              </div>
-            </div>
-            <div class="dropdown-row">
-              <div class="row-header">🔽 [Jun/2022] <font color="#005dff">[Talk]</font> ROS Developers Day 2022 </div>
-              <div class="row-content">
-                <p>Gave a talk on <b>Using Firebase Realtime Database to Control Robots Remotely over the Internet</b> @ <b>ROS Developers Meetup 2022</b></p>
-              </div>
-            </div>
-          </div>
-          <!-- End Recent Highlights Display -->
-
-        </div>
-      </div>
-      <!-- End About me body -->
-      <br>
-      
+      <p class="small">Website developed by Nilutpol Kashyap, <a href="https://github.com/nilutpolkashyap">@nilutpolkashyap</a></p>
+      <script src="https://www.freevisitorcounters.com/en/home/counter/1160321/t/5"></script>
     </div>
-    <!-- End Main Body -->
+  </footer>
 
-    <!-- Website footer containing developer details -->
-    <footer>
-      <div align="center">
-        <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1160321/t/5"></script>
-      </div>
-      <p align="center" style="color:rgb(0, 0, 0);">Website Developed By : Nilutpol Kashyap <a style="color:rgb(207, 40, 40);" href="https://github.com/nilutpolkashyap">@nilutpolkashyap</a></p>
-    </footer> 
+  <script src="assets/js/menu.js"></script>
 
-    <script>
-      var snd = new Audio('/assets/audio/name_pronunciation.mp3'); 
-    </script>
-
-    <script src="assets/js/scripts.js"></script>
-
-    <script>
-      function openHighlight(evt, highlightName) {
-        var i, tabhighlightcontent, tabhighlightlinks;
-        tabhighlightcontent = document.getElementsByClassName("tabhighlightcontent");
-        for (i = 0; i < tabhighlightcontent.length; i++) {
-          tabhighlightcontent[i].style.display = "none";
-        }
-        tabhighlightlinks = document.getElementsByClassName("tabhighlightlinks");
-        for (i = 0; i < tabhighlightlinks.length; i++) {
-          tabhighlightlinks[i].className = tabhighlightlinks[i].className.replace(" active", "");
-        }
-        document.getElementById(highlightName).style.display = "block";
-        evt.currentTarget.className += " active";
-      }
-      
-      // Get the element with id="defaultOpen" and click on it
-      document.getElementById("defaultOpen").click();
-    </script>
-          
-    <!-- Start Navigation Bar JS script -->
-    <script>
-      window.onscroll = function() {myFunction()};
-
-      var main_navbar = document.getElementById("main_navbar");
-      var sticky = main_navbar.offsetTop;
-
-      function myFunction() {
-        if (window.pageYOffset >= sticky) {
-          main_navbar.classList.add("sticky")
-        } else {
-          main_navbar.classList.remove("sticky");
-        }
-      }
-    </script>
-    <!-- End Navigation Bar JS script -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
-  </body>
+  <script src="assets/js/navsim.js"></script>
+  <script src="assets/js/slideshow.js"></script>
+  <script>
+    document.getElementById('say-name').addEventListener('click', () => {
+      new Audio('assets/audio/name_pronunciation.mp3').play();
+    });
+  </script>
+</body>
 </html>
-
