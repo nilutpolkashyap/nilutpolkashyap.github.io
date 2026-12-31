@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#22573f">
+  <script>
+    // GitHub Pages shows this file for every address that does not exist. Links to pages of the
+    // earlier site go to the window that replaced them; anything else gets the message below.
+    var moved = {
+      projects: 'projects', opensource: 'projects/open-source', blogs: 'projects/writing', mentions: 'projects/talks',
+      experience: 'experience', timeline: 'experience', achievements: 'awards', about: 'about', publications: 'about'
+    };
+    // Runs of slashes become one, so an address like //other.site/about can't lead off this site
+    var parts = location.pathname.replace(/\/+/g, '/').replace(/\/$/, '').split('/');
+    var page = parts.pop().replace(/\.html?$/i, '').toLowerCase();
+    var home = parts.join('/') + '/';
+    if (Object.prototype.hasOwnProperty.call(moved, page)) location.replace(home + '#' + moved[page]);
+  </script>
+  <style>
+    /* Everything is inline, because this page can be shown at any depth */
+    * { box-sizing: border-box; margin: 0; }
+    body { min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; justify-items: center; padding: 32px 24px; text-align: center; color: #fff; font: 17px/1.55 "Ubuntu Sans", Ubuntu, system-ui, sans-serif;
+      background: radial-gradient(120% 90% at 50% 40%, transparent 40%, rgba(5, 24, 15, .5)), repeating-linear-gradient(-14deg, #2f7553 0 5px, #27664a 5px 9px, #1f543d 9px 13px); }
+    svg { width: min(430px, 88vw); height: auto; display: block; }
+    h1 { font-size: clamp(30px, 7vw, 44px); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-top: 22px; }
+    h1, p { text-shadow: 0 1px 2px rgba(5, 24, 15, .6), 0 0 18px rgba(5, 24, 15, .5); }
+    p { max-width: 38ch; margin-top: 10px; overflow-wrap: anywhere; }
+    a { display: inline-block; margin-top: 24px; padding: 11px 20px; border-radius: 10px; background: #f4d27c; color: #1a2a20; font-weight: 650; text-decoration: none; }
+    a:hover { background: #ffe39b; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <svg viewBox="0 0 430 150" aria-hidden="true">
+    <path d="M118 75H262" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 18"/>
+    <g fill="#0a1f16" opacity=".35"><path d="M16 58 26 48h64l25 21v26l-25 21H26l-10-11z"/><circle cx="362" cy="88" r="52"/></g>
+    <g transform="translate(62 72) scale(1.75)">
+      <rect x="-26" y="-29" width="22" height="9.5" rx="3.2" fill="#25282b"/><rect x="-26" y="19.5" width="22" height="9.5" rx="3.2" fill="#25282b"/>
+      <path d="M-31-14.5-26-20H17.5L30-9.5V9.5L17.5 20H-26l-5-5.5z" fill="#f2ecdd" stroke="#6b6555" stroke-width=".9"/>
+      <path d="M18.6-5.4A2.4 2.4 0 0 1 21-7.8h5.2V7.8H21a2.4 2.4 0 0 1-2.4-2.4z" fill="#cd4331"/><rect x="3.4" y="-15.6" width="16" height="12.4" rx="1" fill="#1c7fb0"/><rect x="4" y="5.5" width="11" height="9.5" rx=".8" fill="#b5281f"/>
+      <rect x="-26" y="-14.8" width="27" height="29.6" rx="3" fill="#fbf7ec" stroke="#756e5d" stroke-width=".8"/><circle cx="-12.5" r="10.6" fill="#434a98"/><circle cx="-15.6" cy="-3.4" r="3.4" fill="#7178c4"/>
+    </g>
+    <path d="m277 64 22 22m0-22-22 22" stroke="#ff5a43" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#2c6b45"><circle cx="350" cy="72" r="38"/><circle cx="326" cy="92" r="24"/><circle cx="380" cy="94" r="25"/><circle cx="382" cy="52" r="25"/><circle cx="328" cy="50" r="24"/></g>
+    <g fill="#5d9a4e"><circle cx="344" cy="64" r="25"/><circle cx="322" cy="84" r="13"/><circle cx="371" cy="50" r="15"/></g>
+  </svg>
+  <h1>There’s no page here</h1>
+  <p>The robot looked for <b id="where">this address</b> and found only crops.</p>
+  <a id="home" href="/">Go to the desktop</a>
+  <script>
+    document.getElementById('home').href = home;
+    try { document.getElementById('where').textContent = decodeURI(location.pathname); } catch (e) { /* keep the wording above */ }
+  </script>
+</body>
+</html>
