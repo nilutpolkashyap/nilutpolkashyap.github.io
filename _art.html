@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;padding:16px;font:13px sans-serif;background:linear-gradient(90deg,#2c7a56 0 25%,#f4f7f2 25% 75%,#17201c 75%)}.r{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:14px}.b svg{width:112px;height:112px}.s svg{width:32px;height:32px}.l svg{width:26px;height:26px;color:#234}.c>div{width:330px;height:248px;border-radius:8px;overflow:hidden}.c svg{width:100%;height:100%;display:block}.rv svg{width:432px;height:408px}</style>
+<div id=o></div><script src=js/core.js></script><script src=js/art.js></script><script>
+const o=document.getElementById('o'),A=['start','about','files','experience','awards','terminal','navigator','contact','settings'];
+for(const c of['b','s']){const r=Desk.el('div.r.'+c);A.forEach(a=>r.append(Desk.icon('app-'+a)));o.append(r)}
+const L=Desk.el('div.r.l');[...document.querySelectorAll('symbol')].filter(s=>/^[ib]-/.test(s.id)).forEach(s=>L.append(Desk.icon(s.id)));o.append(L);
+const c=Desk.el('div.r.c');for(const k in Desk.drawings){const d=Desk.el('div');d.innerHTML=Desk.drawings[k];c.append(d)}const rv=Desk.el('div.rv');rv.innerHTML=Desk.roverSVG;o.append(c);c.append(rv);
+</script>

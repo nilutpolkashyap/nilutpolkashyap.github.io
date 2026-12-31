@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:"Ubuntu Sans";src:url(assets/fonts/UbuntuSans.woff2);font-weight:100 800;font-stretch:75% 100%}html,body{margin:0;height:100%;overflow:hidden;background:#333}canvas{position:fixed;inset:0;width:100%;height:100%}</style>
+<canvas id=c></canvas><script src=js/field.js></script><script>
+window.go=async(night,lamp,bot,o={})=>{
+ await document.fonts.load('800 100px "Ubuntu Sans"');
+ const W=innerWidth,H=innerHeight,dpr=o.dpr||1; const S=Math.min(1.7,Math.max(.6,Math.sqrt(W*H)/1140));
+ const f=window.f||(window.f=Desk.createField(document.getElementById('c'))); if(!f) return 'nogl';
+ const x=o.x??W*.098, w=o.w??W*.385; const m=document.createElement('canvas').getContext('2d'); 
+ const L=[];let y=o.y??H*.50; for(const t of (o.lines||['NILUTPOL','KASHYAP'])){ m.font='800 100px "Ubuntu Sans"'; const mw=m.measureText(t).width; const fs=100*w/mw; const cap=fs*.693; y+=cap; L.push({text:t,x,y,font:`800 ${fs}px "Ubuntu Sans"`}); y+=w*.045; }
+ const trees=(o.trees||[[.455,.80,34],[.60,.955,30],[.66,.985,40],[.72,.93,27],[.985,.80,44],[.955,.90,36],[1.0,.93,40],[.30,.02,26],[.345,-.01,36],[.40,.015,24]]).map(([a,b,r])=>({x:a*W,y:b*H,r:r*S}));
+ f.bake({W,H,dpr,S,lettering:L,trees,pivot:{x:W-70*S,y:70*S,r:270*S}});
+ f.render({night,time:12,lamp,x:bot[0],y:bot[1],th:bot[2]}); return [S,f.gl.getError()];
+}
+</script>
